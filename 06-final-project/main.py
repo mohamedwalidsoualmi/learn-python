@@ -22,3 +22,7 @@ while choice != "0":
                 print("Result:", a / b)
             else:
                 print("Error: division by zero")
+    elif choice == "0":
+        print("End of program")
+    else:
+        print("Unknown option")
